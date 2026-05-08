@@ -1,65 +1,67 @@
-import Image from "next/image";
+"use client";
+
+import { motion } from "framer-motion";
+import { AccentButton } from "./components/AccentButton";
+import { Header } from "./components/Header";
+import { Footer } from "./components/Footer";
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
+    <div className="min-h-screen flex flex-col relative overflow-hidden bg-[#05060f] text-slate-100">
+      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top_left,_rgba(56,189,248,0.14),transparent_22%),radial-gradient(circle_at_bottom_right,_rgba(168,85,247,0.14),transparent_20%)]" />
+      <div className="absolute inset-x-0 top-0 h-36 bg-gradient-to-b from-slate-950/95 to-transparent" />
+
+      <Header />
+
+      <main className="flex-1 mx-auto max-w-7xl px-6 pb-20 pt-8 sm:px-10">
+        <section id="home" className="relative overflow-hidden rounded-[2rem] border border-white/10 bg-slate-950/75 px-6 py-16 shadow-[0_40px_120px_rgba(15,23,42,0.45)] sm:px-10 lg:px-14">
+          <div className="absolute -right-16 top-4 h-72 w-72 rounded-full bg-cyan-400/10 blur-3xl" />
+          <div className="absolute -left-16 bottom-10 h-72 w-72 rounded-full bg-fuchsia-500/10 blur-3xl" />
+          <div className="relative grid gap-12 lg:grid-cols-[1fr_0.9fr] lg:items-center">
+            <div className="max-w-2xl">
+              <motion.span initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }} className="mb-4 inline-flex rounded-full border border-cyan-400/20 bg-slate-900/70 px-4 py-2 text-xs uppercase tracking-[0.32em] text-cyan-300/90">
+                High-End Development
+              </motion.span>
+              <motion.h1 initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7 }} className="mb-6 max-w-xl text-4xl font-semibold leading-tight tracking-tight text-slate-100 sm:text-5xl lg:text-6xl">
+                Discord Bots & FiveM Web Development
+              </motion.h1>
+              <motion.p initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.75, delay: 0.1 }} className="max-w-xl text-lg leading-8 text-slate-300 sm:text-xl">
+                Moderne Systeme für RP-Server & Communities
+              </motion.p>
+              <motion.div initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, delay: 0.2 }} className="mt-10 flex flex-col gap-4 sm:flex-row sm:items-center">
+                <AccentButton href="/contact">Jetzt Discord schreiben</AccentButton>
+                <a href="/services" className="inline-flex items-center rounded-full border border-cyan-400/20 bg-white/5 px-6 py-3 text-sm font-semibold text-slate-100 transition hover:border-cyan-300/40 hover:bg-white/10">
+                  Leistungen entdecken
+                </a>
+              </motion.div>
+            </div>
+            <motion.div initial={{ opacity: 0, scale: 0.95 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 0.8, delay: 0.15 }} className="relative rounded-[2rem] border border-cyan-400/10 bg-slate-900/70 p-8 shadow-[0_32px_120px_rgba(15,23,42,0.32)] backdrop-blur-xl">
+              <div className="absolute inset-x-8 top-8 h-32 rounded-[1.75rem] bg-gradient-to-br from-cyan-400/15 via-transparent to-fuchsia-500/10 blur-3xl" />
+              <div className="relative space-y-6">
+                <div className="rounded-3xl border border-slate-800/80 bg-slate-950/95 p-6">
+                  <p className="text-sm uppercase tracking-[0.26em] text-cyan-300/80">Was du bekommst</p>
+                  <h3 className="mt-4 text-2xl font-semibold text-slate-100">Premium Web-Lösungen</h3>
+                  <p className="mt-3 text-sm leading-7 text-slate-300">
+                    Klar strukturierte Projekte, schnelle Iteration und ein dunkles Neon-Design mit hoher Detailtiefe.
+                  </p>
+                </div>
+                <div className="grid gap-4 sm:grid-cols-2">
+                  <div className="rounded-3xl border border-white/10 bg-slate-900/85 p-5">
+                    <p className="text-sm uppercase tracking-[0.24em] text-cyan-300/80">Uptime</p>
+                    <p className="mt-4 text-3xl font-semibold text-slate-100">24/7</p>
+                  </div>
+                  <div className="rounded-3xl border border-white/10 bg-slate-900/85 p-5">
+                    <p className="text-sm uppercase tracking-[0.24em] text-cyan-300/80">Launch</p>
+                    <p className="mt-4 text-3xl font-semibold text-slate-100">Ready</p>
+                  </div>
+                </div>
+              </div>
+            </motion.div>
+          </div>
+        </section>
       </main>
+
+      <Footer />
     </div>
   );
 }
