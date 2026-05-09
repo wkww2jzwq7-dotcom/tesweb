@@ -32,10 +32,10 @@ export default function Contact() {
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.7 }}
-              className="rounded-[2rem] border border-cyan-400/10 bg-slate-900/90 p-8 shadow-[0_30px_80px_rgba(15,23,42,0.28)]"
+              className="rounded-[2rem] border border-amber-400/10 bg-slate-900/90 p-8 shadow-[0_30px_80px_rgba(15,23,42,0.28)]"
             >
               <div className="mb-8 rounded-3xl border border-white/10 bg-slate-950/95 p-6">
-                <p className="text-xs uppercase tracking-[0.32em] text-cyan-300/80">Discord Kontakt</p>
+                <p className="text-xs uppercase tracking-[0.32em] text-amber-300/80">Discord Kontakt</p>
                 <h3 className="mt-4 text-2xl font-semibold text-slate-100">Drxmsy</h3>
                 <p className="mt-2 text-sm leading-7 text-slate-300">Schnelle Antwort bei Anfragen zu Bots, FiveM-Webseiten und Custom APIs.</p>
               </div>
@@ -46,7 +46,7 @@ export default function Contact() {
                 </div>
                 <div className="rounded-3xl border border-white/10 bg-slate-950/95 p-5">
                   <p className="text-sm uppercase tracking-[0.26em] text-slate-400">Email</p>
-                  <a href="mailto:drxmsy.design@proton.me" className="mt-3 text-base font-medium text-cyan-300 hover:text-cyan-200 transition">
+                  <a href="mailto:drxmsy.design@proton.me" className="mt-3 text-base font-medium text-amber-300 hover:text-amber-200 transition">
                     drxmsy.design@proton.me
                   </a>
                 </div>

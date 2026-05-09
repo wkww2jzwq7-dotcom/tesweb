@@ -11,10 +11,10 @@ export function AccentButton({ href, children, variant = "solid", className = ""
   return (
     <a
       href={href}
-      className={`inline-flex items-center justify-center rounded-full px-6 py-3 text-sm font-semibold transition duration-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-300 ${
+      className={`inline-flex items-center justify-center rounded-full px-6 py-3 text-sm font-semibold transition duration-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-300 ${
         variant === "solid"
-          ? "bg-cyan-400 text-slate-950 shadow-[0_20px_60px_rgba(34,211,238,0.16)] hover:bg-cyan-300"
-          : "border border-cyan-400/20 bg-white/5 text-slate-100 hover:border-cyan-300/40 hover:bg-white/10"
+          ? "bg-amber-400 text-slate-950 shadow-[0_20px_60px_rgba(251,191,36,0.16)] hover:bg-amber-300"
+          : "border border-amber-400/20 bg-white/5 text-slate-100 hover:border-amber-300/40 hover:bg-white/10"
       } ${className}`}
     >
       {children}

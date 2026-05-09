@@ -12,18 +12,21 @@ const services = [
     description: "Individuelle Bots mit Automatisierung, Rollen, Moderation, Economy und Community-Funktionen.",
     accent: "Bots & Automationen",
     icon: "🤖",
+    price: "Ab 5 €",
   },
   {
     title: "FiveM Webseiten",
     description: "Professionelle Webseiten für Server, Bewerbungen, VIP-Bereiche und Community-Präsentation.",
     accent: "Webentwicklung",
     icon: "🌐",
+    price: "Ab 10 €",
   },
   {
     title: "Bot Hosting",
     description: "Zuverlässiges Hosting für deine Discord Bots mit 24/7 Verfügbarkeit und schnellem Support.",
     accent: "Infrastructure",
     icon: "☁️",
+    price: "Ab 3,99 €",
   },
 ];
 
@@ -52,6 +55,32 @@ export default function Services() {
               <InfoCard key={service.title} {...service} />
             ))}
           </div>
+
+          <section className="mt-14 rounded-[2rem] border border-white/10 bg-slate-950/75 p-8 shadow-[0_40px_120px_rgba(15,23,42,0.35)] sm:p-10">
+            <div className="flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
+              <div>
+                <p className="mb-4 text-sm uppercase tracking-[0.24em] text-amber-300/80">Preise</p>
+                <h3 className="text-3xl font-semibold tracking-tight text-slate-100 sm:text-4xl">
+                  Startpreise pro Kategorie
+                </h3>
+                <p className="mt-4 max-w-2xl text-base leading-8 text-slate-300 sm:text-lg">
+                  Transparente Einstiegspreise für Bots, Webseiten und Hosting – schnell sichtbar und direkt vergleichbar.
+                </p>
+              </div>
+              <AccentButton href="/contact" className="self-start">
+                Jetzt anfragen
+              </AccentButton>
+            </div>
+            <div className="mt-10 grid gap-4 sm:grid-cols-3">
+              {services.map((service) => (
+                <div key={service.title} className="rounded-3xl border border-white/10 bg-slate-900/90 p-5">
+                  <p className="text-sm uppercase tracking-[0.24em] text-amber-300/90">{service.title}</p>
+                  <p className="mt-4 text-2xl font-semibold text-slate-100">{service.price}</p>
+                  <p className="mt-3 text-sm leading-6 text-slate-400">{service.description}</p>
+                </div>
+              ))}
+            </div>
+          </section>
         </section>
       </main>
 

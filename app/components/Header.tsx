@@ -2,6 +2,7 @@ import { AccentButton } from "../components/AccentButton";
 
 const navigation = [
   { label: "Home", href: "/" },
+  { label: "Preise", href: "/pricing" },
   { label: "Services", href: "/services" },
   { label: "Showcase", href: "/showcase" },
   { label: "Features", href: "/features" },
@@ -17,7 +18,7 @@ export function Header() {
         </a>
         <nav className="hidden items-center gap-8 md:flex">
           {navigation.map((item) => (
-            <a key={item.href} href={item.href} className="text-sm text-slate-300 transition hover:text-cyan-300">
+            <a key={item.href} href={item.href} className="text-sm text-slate-300 transition hover:text-amber-300">
               {item.label}
             </a>
           ))}

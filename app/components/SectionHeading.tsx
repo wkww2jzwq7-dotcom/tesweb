@@ -11,7 +11,7 @@ export function SectionHeading({ eyebrow, title, description, children }: Sectio
   return (
     <div className="max-w-3xl">
       {eyebrow ? (
-        <p className="mb-4 text-sm uppercase tracking-[0.24em] text-cyan-300/80">
+        <p className="mb-4 text-sm uppercase tracking-[0.24em] text-amber-300/80">
           {eyebrow}
         </p>
       ) : null}
